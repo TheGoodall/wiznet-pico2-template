@@ -1,0 +1,7 @@
+[toolchain]
+channel = "nightly"
+components = [ "rust-src", "rustfmt", "llvm-tools-preview" ]
+targets = [
+    "thumbv8m.main-none-eabihf",
+    "riscv32imac-unknown-none-elf",
+]
